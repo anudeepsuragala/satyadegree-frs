@@ -1,0 +1,67 @@
+College FRS v2 running at http://127.0.0.1:5000 (SFace/YuNet models: OK)
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+127.0.0.1 - - [19/Dec/2026 17:22:04] "GET /api/kiosk/status HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:22:46] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [19/Dec/2026 17:22:46] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:22:46] "GET /static/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:22:47] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Dec/2026 17:23:07] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [19/Dec/2026 17:23:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:23:07] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [19/Dec/2026 17:23:16] "GET /students HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:23:16] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [19/Dec/2026 17:23:16] "GET /students/2/photo?v=2026-12-19T11:27:21 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:23:16] "GET /students/6/photo?v=2026-12-19T11:53:50 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:23:16] "GET /students/4/photo?v=2026-12-19T11:39:43 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:23:16] "GET /students/3/photo?v=2026-12-19T11:32:24 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:24:06] "POST /students/add HTTP/1.1" 302 -
+127.0.0.1 - - [19/Dec/2026 17:24:06] "GET /students HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:24:06] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [19/Dec/2026 17:24:06] "GET /students/6/photo?v=2026-12-19T11:53:50 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:24:06] "GET /students/2/photo?v=2026-12-19T11:27:21 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:24:06] "GET /students/4/photo?v=2026-12-19T11:39:43 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:24:06] "GET /students/8/photo?v=2026-12-19T17:24:06 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:24:06] "GET /students/3/photo?v=2026-12-19T11:32:24 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:24:28] "POST /students/add HTTP/1.1" 302 -
+127.0.0.1 - - [19/Dec/2026 17:24:28] "GET /students HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:24:29] "GET /students/2/photo?v=2026-12-19T11:27:21 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:24:29] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [19/Dec/2026 17:24:29] "GET /students/6/photo?v=2026-12-19T11:53:50 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:24:29] "GET /students/4/photo?v=2026-12-19T11:39:43 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:24:29] "GET /students/8/photo?v=2026-12-19T17:24:06 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:24:29] "GET /students/3/photo?v=2026-12-19T11:32:24 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:25:10] "POST /students/add HTTP/1.1" 302 -
+127.0.0.1 - - [19/Dec/2026 17:25:10] "GET /students HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:25:10] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [19/Dec/2026 17:25:10] "GET /students/2/photo?v=2026-12-19T11:27:21 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:25:10] "GET /students/9/photo?v=2026-12-19T17:25:10 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:25:10] "GET /students/6/photo?v=2026-12-19T11:53:50 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:25:10] "GET /students/4/photo?v=2026-12-19T11:39:43 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:25:10] "GET /students/8/photo?v=2026-12-19T17:24:06 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:25:10] "GET /students/3/photo?v=2026-12-19T11:32:24 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:25:32] "GET /attendance HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:25:32] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [19/Dec/2026 17:25:40] "POST /attendance/mark-manual HTTP/1.1" 302 -
+127.0.0.1 - - [19/Dec/2026 17:25:40] "GET /attendance?date=2026-12-19 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:25:40] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [19/Dec/2026 17:25:48] "GET /attendance/kiosk HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:25:48] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [19/Dec/2026 17:25:48] "GET /static/kiosk.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:25:58] "POST /api/scan-qr HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:25:59] "POST /api/scan-qr HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:26:01] "POST /api/scan-qr HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:26:03] "POST /api/scan-qr HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:26:04] "POST /api/scan-qr HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:26:05] "GET /api/lookup?code=2222 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:27:03] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:27:03] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [19/Dec/2026 17:27:36] "GET /attendance HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:27:36] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [19/Dec/2026 17:29:06] "GET /attendance/kiosk HTTP/1.1" 200 -
+127.0.0.1 - - [19/Dec/2026 17:29:06] "GET /static/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [19/Dec/2026 17:29:06] "GET /static/kiosk.js HTTP/1.1" 304 -
+127.0.0.1 - - [19/Dec/2026 17:29:13] "GET /api/lookup?code=6148 HTTP/1.1" 200 -
